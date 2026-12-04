@@ -7,6 +7,7 @@ https://adventofcode.com
 - https://adventofcode.com/2026/day/1 ✓✓✓
 - https://adventofcode.com/2026/day/2 ✓
 - https://adventofcode.com/2026/day/3 ✓✓
+- https://adventofcode.com/2026/day/4 ✓
 
 ## 2025
 
