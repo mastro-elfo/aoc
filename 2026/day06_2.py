@@ -5,16 +5,18 @@ from typing import Any
 
 type Lights = dict[str, set[str]]
 
+type Node = tuple[str, tuple[int, int]]
+
+N1 = "1", (47, 30)
+N2 = "2", (29, 59)
+N3 = "3", (56, 35)
+
 
 def solution(content: list[str]) -> Any:
     lights = parse(content)
-    intersection = circle_intersection(
-        "1", (47, 30), "2", (29, 59), "3", (56, 35), "2026", lights
-    )
+    intersection = circle_intersection(N1, N2, N3, "2026", lights)
     for l in lights:
-        unique = circle_intersection(
-            "1", (47, 30), "2", (29, 59), "3", (56, 35), l, lights
-        )
+        unique = circle_intersection(N1, N2, N3, l, lights)
         if len(unique) == 1:
             p4 = unique.pop()
             d4 = distance(l, "2026", lights)
@@ -28,15 +30,15 @@ def solution(content: list[str]) -> Any:
 
 
 def circle_intersection(
-    id1: str,
-    c1: tuple[int, int],
-    id2: str,
-    c2: tuple[int, int],
-    id3: str,
-    c3: tuple[int, int],
+    p1: Node,
+    p2: Node,
+    p3: Node,
     target: str,
     lights: Lights,
 ):
+    id1, c1 = p1
+    id2, c2 = p2
+    id3, c3 = p3
     return (
         circumference(c1, distance(id1, target, lights))
         & circumference(c2, distance(id2, target, lights))

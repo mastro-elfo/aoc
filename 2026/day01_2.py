@@ -1,23 +1,32 @@
 # pylint: disable=missing-module-docstring, missing-function-docstring
 
 
+import functools
 from typing import Any
 
 
 def solution(content: list[str]) -> Any:
-    crates = {}
-    for line in content:
-        if line in crates:
-            crates[line] += 1
-        else:
-            crates[line] = 1
-
     fst, snd, trd, *_ = sorted(
-        ((key, count) for key, count in crates.items()),
-        key=lambda item: item[1],
+        functools.reduce(parse, content, {}).items(), key=get_frequency
     )[:3]
+    return get_id(fst) * get_id(snd) * get_id(trd)
 
-    return int(fst[0]) * int(snd[0]) * int(trd[0])
+
+def parse(acc: dict[int, int], cur: str) -> dict[int, int]:
+    item_id = int(cur.strip())
+    out = acc.copy()
+    out.update({item_id: 1 + acc.get(item_id, 0)})
+    return out
+
+
+def get_id(item: tuple[int, int]) -> int:
+    item_id, _ = item
+    return item_id
+
+
+def get_frequency(item: tuple[int, int]) -> int:
+    _, count = item
+    return count
 
 
 def main() -> None:

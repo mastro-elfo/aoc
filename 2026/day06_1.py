@@ -9,7 +9,7 @@ type Lights = dict[str, set[str]]
 def solution(content: list[str]) -> Any:
     lights = parse(content)
 
-    to_remove = {l for l in lights if len(lights[l]) == 2}
+    to_remove = {k for k, l in lights.items() if len(l) == 2}
     while to_remove and len(lights) > 1:
         cache = set()
         for k in to_remove:
