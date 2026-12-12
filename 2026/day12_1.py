@@ -10,6 +10,9 @@ RECURSIVE_EXPANSIONS = 8
 
 def solution(content: str) -> Any:
     rooms = [solve_for(parse_room(block)) for block in content.split("\n\n\n")]
+    # print([n for n, _, _, s in rooms if not s])
+    # tuple.
+    # return
 
     _, troom, _, _ = next(room for room in rooms if get_name(room) == "T")
     workshop = recursive_deployment(rooms, troom)
@@ -31,7 +34,7 @@ def solve(rooms: list[Room], workshop: list[list[str]], row: int):
 
     currents = {(row, 0, "l")}
     steps = {}
-    while currents and max(col for _, col, _ in currents) < len(workshop):
+    while currents and max(col for _, col, _ in currents) < large:
         frontier = set()
         for current in currents:
             crow, ccol, cdir = current
@@ -46,6 +49,7 @@ def solve(rooms: list[Room], workshop: list[list[str]], row: int):
                         steps[neighbor] = steps.get(current, 0) + ks + 1
         currents = frontier
     if currents:
+        print()
         print(
             "Winner",
             steps.get(
@@ -142,7 +146,7 @@ def parse_room(block: str) -> Room:
         name_block[6],
         [list(line) for line in recursive_block.split("\n")],
         mundane_block.split("\n"),
-        dict(),
+        {},
     )
 
 
