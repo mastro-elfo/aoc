@@ -15,7 +15,7 @@ https://adventofcode.com
 - https://adventofcode.com/2026/day/9 ½
 - https://adventofcode.com/2026/day/10 ½
 - https://adventofcode.com/2026/day/11 ✓
-- https://adventofcode.com/2026/day/12
+- https://adventofcode.com/2026/day/12 🚧
 
 ## 2025
 
