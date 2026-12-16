@@ -28,14 +28,15 @@ solution = pretty . helper . foldl parse Map.empty . lines
     helper mp = helper2 mp (intersection mp n1 n2 n3 "2026")
     helper2 mp int =
       (!! 0)
-        . helper3 (\acc (k, ck : _) -> acc `intersect` circumference ck (distance mp k "2026")) int
+        . fastFoldl (\acc (k, ck : _) -> acc `intersect` circumference ck (distance mp k "2026")) int
         . filter ((== EQ) . (`compareLength` 1) . snd)
         . map (\k -> (k, intersection mp n1 n2 n3 k))
         $ Map.keys mp
 
-    helper3 _ [x] _ = [x]
-    helper3 _ acc [] = acc
-    helper3 f acc (x : xs) = helper3 f (f acc x) xs
+    -- This function exits as soon as the accumulator contains only one result (i.e. the solution)
+    fastFoldl _ [x] _ = [x]
+    fastFoldl _ acc [] = acc
+    fastFoldl f acc (x : xs) = fastFoldl f (f acc x) xs
 
 pretty :: Coords -> String
 pretty (row, col) = show row ++ "," ++ show col
