@@ -174,3 +174,4 @@ https://adventofcode.com
 - https://adventofcode.com/2015/day/12 ✓
 - https://adventofcode.com/2015/day/13 ✓
 - https://adventofcode.com/2015/day/14 ✓
+- https://adventofcode.com/2015/day/15 ✓
