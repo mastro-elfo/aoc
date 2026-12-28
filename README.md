@@ -178,3 +178,4 @@ https://adventofcode.com
 - https://adventofcode.com/2015/day/16 ✓
 - https://adventofcode.com/2015/day/17 ✓
 - https://adventofcode.com/2015/day/18 ✓
+- https://adventofcode.com/2015/day/19 ½
