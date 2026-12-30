@@ -83,6 +83,10 @@ https://adventofcode.com
 - https://adventofcode.com/2023/day/19 ½
 - https://adventofcode.com/2023/day/20
 - https://adventofcode.com/2023/day/21 ½
+- https://adventofcode.com/2023/day/22
+- https://adventofcode.com/2023/day/23
+- https://adventofcode.com/2023/day/24
+- https://adventofcode.com/2023/day/25
 
 ## 2022
 
@@ -97,6 +101,20 @@ https://adventofcode.com
 - https://adventofcode.com/2022/day/9 ✓
 - https://adventofcode.com/2022/day/10 ✓
 - https://adventofcode.com/2022/day/11 ½
+- https://adventofcode.com/2022/day/12
+- https://adventofcode.com/2022/day/13
+- https://adventofcode.com/2022/day/14
+- https://adventofcode.com/2022/day/15
+- https://adventofcode.com/2022/day/16
+- https://adventofcode.com/2022/day/17
+- https://adventofcode.com/2022/day/18
+- https://adventofcode.com/2022/day/19
+- https://adventofcode.com/2022/day/20
+- https://adventofcode.com/2022/day/21
+- https://adventofcode.com/2022/day/22
+- https://adventofcode.com/2022/day/23
+- https://adventofcode.com/2022/day/24
+- https://adventofcode.com/2022/day/25
 
 ## 2021
 
@@ -107,6 +125,24 @@ https://adventofcode.com
 - https://adventofcode.com/2021/day/5 ✓✓✓
 - https://adventofcode.com/2021/day/6 ✓✓✓✨
 - https://adventofcode.com/2021/day/7 ✓✓✓✨
+- https://adventofcode.com/2021/day/8
+- https://adventofcode.com/2021/day/9
+- https://adventofcode.com/2021/day/10
+- https://adventofcode.com/2021/day/11
+- https://adventofcode.com/2021/day/12
+- https://adventofcode.com/2021/day/13
+- https://adventofcode.com/2021/day/14
+- https://adventofcode.com/2021/day/15
+- https://adventofcode.com/2021/day/16
+- https://adventofcode.com/2021/day/17
+- https://adventofcode.com/2021/day/18
+- https://adventofcode.com/2021/day/19
+- https://adventofcode.com/2021/day/20
+- https://adventofcode.com/2021/day/21
+- https://adventofcode.com/2021/day/22
+- https://adventofcode.com/2021/day/23
+- https://adventofcode.com/2021/day/24
+- https://adventofcode.com/2021/day/25
 
 ## 2020
 
@@ -117,6 +153,24 @@ https://adventofcode.com
 - https://adventofcode.com/2020/day/5 ✓✓✓✨
 - https://adventofcode.com/2020/day/6 ✓✓✓✨
 - https://adventofcode.com/2020/day/7 ✓✓✓✨
+- https://adventofcode.com/2020/day/8
+- https://adventofcode.com/2020/day/9
+- https://adventofcode.com/2020/day/10
+- https://adventofcode.com/2020/day/11
+- https://adventofcode.com/2020/day/12
+- https://adventofcode.com/2020/day/13
+- https://adventofcode.com/2020/day/14
+- https://adventofcode.com/2020/day/15
+- https://adventofcode.com/2020/day/16
+- https://adventofcode.com/2020/day/17
+- https://adventofcode.com/2020/day/18
+- https://adventofcode.com/2020/day/19
+- https://adventofcode.com/2020/day/20
+- https://adventofcode.com/2020/day/21
+- https://adventofcode.com/2020/day/22
+- https://adventofcode.com/2020/day/23
+- https://adventofcode.com/2020/day/24
+- https://adventofcode.com/2020/day/25
 
 ## 2019
 
@@ -127,6 +181,24 @@ https://adventofcode.com
 - https://adventofcode.com/2019/day/5 ✓✓✓
 - https://adventofcode.com/2019/day/6 ✓✓✓
 - https://adventofcode.com/2019/day/7 ✓✓✓
+- https://adventofcode.com/2019/day/8
+- https://adventofcode.com/2019/day/9
+- https://adventofcode.com/2019/day/10
+- https://adventofcode.com/2019/day/11
+- https://adventofcode.com/2019/day/12
+- https://adventofcode.com/2019/day/13
+- https://adventofcode.com/2019/day/14
+- https://adventofcode.com/2019/day/15
+- https://adventofcode.com/2019/day/16
+- https://adventofcode.com/2019/day/17
+- https://adventofcode.com/2019/day/18
+- https://adventofcode.com/2019/day/19
+- https://adventofcode.com/2019/day/20
+- https://adventofcode.com/2019/day/21
+- https://adventofcode.com/2019/day/22
+- https://adventofcode.com/2019/day/23
+- https://adventofcode.com/2019/day/24
+- https://adventofcode.com/2019/day/25
 
 ## 2018
 
@@ -137,6 +209,24 @@ https://adventofcode.com
 - https://adventofcode.com/2018/day/5 ✓✓✓
 - https://adventofcode.com/2018/day/6 ✓✓✓
 - https://adventofcode.com/2018/day/7 ✓✓✓
+- https://adventofcode.com/2018/day/8
+- https://adventofcode.com/2018/day/9
+- https://adventofcode.com/2018/day/10
+- https://adventofcode.com/2018/day/11
+- https://adventofcode.com/2018/day/12
+- https://adventofcode.com/2018/day/13
+- https://adventofcode.com/2018/day/14
+- https://adventofcode.com/2018/day/15
+- https://adventofcode.com/2018/day/16
+- https://adventofcode.com/2018/day/17
+- https://adventofcode.com/2018/day/18
+- https://adventofcode.com/2018/day/19
+- https://adventofcode.com/2018/day/20
+- https://adventofcode.com/2018/day/21
+- https://adventofcode.com/2018/day/22
+- https://adventofcode.com/2018/day/23
+- https://adventofcode.com/2018/day/24
+- https://adventofcode.com/2018/day/25
 
 ## 2017
 
@@ -147,6 +237,24 @@ https://adventofcode.com
 - https://adventofcode.com/2017/day/5 ✓✓✓
 - https://adventofcode.com/2017/day/6 ✓✓✓
 - https://adventofcode.com/2017/day/7 ✓✓✓
+- https://adventofcode.com/2017/day/8
+- https://adventofcode.com/2017/day/9
+- https://adventofcode.com/2017/day/10
+- https://adventofcode.com/2017/day/11
+- https://adventofcode.com/2017/day/12
+- https://adventofcode.com/2017/day/13
+- https://adventofcode.com/2017/day/14
+- https://adventofcode.com/2017/day/15
+- https://adventofcode.com/2017/day/16
+- https://adventofcode.com/2017/day/17
+- https://adventofcode.com/2017/day/18
+- https://adventofcode.com/2017/day/19
+- https://adventofcode.com/2017/day/20
+- https://adventofcode.com/2017/day/21
+- https://adventofcode.com/2017/day/22
+- https://adventofcode.com/2017/day/23
+- https://adventofcode.com/2017/day/24
+- https://adventofcode.com/2017/day/25
 
 ## 2016
 
@@ -157,6 +265,24 @@ https://adventofcode.com
 - https://adventofcode.com/2016/day/5 ✓✓✓
 - https://adventofcode.com/2016/day/6 ✓✓✓
 - https://adventofcode.com/2016/day/7 ✓✓✓✨
+- https://adventofcode.com/2016/day/8
+- https://adventofcode.com/2016/day/9
+- https://adventofcode.com/2016/day/10
+- https://adventofcode.com/2016/day/11
+- https://adventofcode.com/2016/day/12
+- https://adventofcode.com/2016/day/13
+- https://adventofcode.com/2016/day/14
+- https://adventofcode.com/2016/day/15
+- https://adventofcode.com/2016/day/16
+- https://adventofcode.com/2016/day/17
+- https://adventofcode.com/2016/day/18
+- https://adventofcode.com/2016/day/19
+- https://adventofcode.com/2016/day/20
+- https://adventofcode.com/2016/day/21
+- https://adventofcode.com/2016/day/22
+- https://adventofcode.com/2016/day/23
+- https://adventofcode.com/2016/day/24
+- https://adventofcode.com/2016/day/25
 
 ## 2015
 
@@ -180,3 +306,8 @@ https://adventofcode.com
 - https://adventofcode.com/2015/day/18 ✓
 - https://adventofcode.com/2015/day/19 ½
 - https://adventofcode.com/2015/day/20 ½
+- https://adventofcode.com/2015/day/21 ✓
+- https://adventofcode.com/2015/day/22
+- https://adventofcode.com/2015/day/23
+- https://adventofcode.com/2015/day/24
+- https://adventofcode.com/2015/day/25
