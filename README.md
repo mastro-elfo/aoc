@@ -307,7 +307,7 @@ https://adventofcode.com
 - https://adventofcode.com/2015/day/19 ½
 - https://adventofcode.com/2015/day/20 ½
 - https://adventofcode.com/2015/day/21 ✓
-- https://adventofcode.com/2015/day/22
+- https://adventofcode.com/2015/day/22 ✓
 - https://adventofcode.com/2015/day/23
 - https://adventofcode.com/2015/day/24
 - https://adventofcode.com/2015/day/25
